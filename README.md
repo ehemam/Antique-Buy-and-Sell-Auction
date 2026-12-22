@@ -1,8 +1,6 @@
 
 # Project Title ANTIQUE BUY AND SELL AUCTION MANAGEMENT SYSTEM
 
-A brief description of what this project does and who it's for
-
 The ANTIQUE BUY AND SELL AUCTION MANAGEMENT SYSTEM (PAMS) represents a modern approach to property auctions, utilizing advanced technology to streamline the entire process. It serves as a centralized platform for property sellers and buyers, facilitating seamless transactions and fostering transparency at every stage of the auction.
 
 Target Audience:
